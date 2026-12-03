@@ -1,0 +1,23 @@
+# ============================================================
+# .gitignore - FeMMe model repository
+# ============================================================
+
+# MATLAB
+*.asv          # Auto-save files
+*.m~
+*.mat          # Data files (add explicitly if needed)
+
+# OpenSim simulation outputs (generated, not source)
+*.sto          # Storage files (kinematics, forces)
+*.mot          # Motion files
+*.log          # Log files
+*_Results/     # OpenSim tool result folders
+
+# OS files
+.DS_Store      # macOS
+Thumbs.db      # Windows
+desktop.ini
+
+# Editor/IDE
+.vscode/
+*.swp
